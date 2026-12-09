@@ -1,3 +1,4 @@
+
 # 💰 MoneyWise — Pocket Money & Savings Tracker
 
 **IAIB 2026 | BUILD – Financial Literacy**
@@ -90,4 +91,11 @@ Data is stored locally and is not automatically synchronized between different d
 
 ## 📸 Screenshots
 
-Screenshots
+### Dashboard
+![MoneyWise Dashboard](Screenshot%202026-12-09%20234708.png)
+
+### Add Entry
+![MoneyWise Add Entry](Screenshot%202026-12-09%20234720.png)
+
+### Savings & Insights
+![MoneyWise Savings and Insights](Screenshot%202026-12-09%20234738.png)
